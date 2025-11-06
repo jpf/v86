@@ -1,0 +1,19 @@
+{
+  "name": "v86-9p",
+  "version": "1.0.0",
+  "description": "9P filesystem protocol implementation extracted from v86",
+  "main": "src/index.js",
+  "keywords": [
+    "9p",
+    "filesystem",
+    "virtio",
+    "9p2000.L"
+  ],
+  "author": "v86 contributors",
+  "license": "BSD-2-Clause",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/copy/v86.git",
+    "directory": "lib/v86-9p"
+  }
+}
